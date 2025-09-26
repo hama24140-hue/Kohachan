@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>浜田高校オープンスクール開催！</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #ffe0b2; /* パステルオレンジ */
+      overflow-x: hidden; /* 横スクロールを防ぐ */
+    }
+    .header {
+      background-color: #ffe0b2;
+      padding: 6rem 1rem;
+      text-align: center;
+    }
+    .header h1 {
+      /* ラメ入りの水色を表現するために、背景画像とtext-clipを使用 */
+      font-family: 'M PLUS Rounded 1c', sans-serif;
+      font-size: 2.5rem; /* フォントサイズを元のサイズに戻しました */
+      font-weight: 700; /* フォントの太さを元に戻しました */
+      background-image: url('https://placehold.co/800x200/81d4fa/e6f7ff?text='); /* 水色と白のグラデーションでラメ感を表現 */
+      background-size: cover;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 2px 2px 0px #e6f7ff, 4px 4px 0px #4a84d4, 6px 6px 10px rgba(0, 0, 0, 0.4);
+    }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- ヘッダー -->
+  <header class="header">
+    <div class="container mx-auto">
+      <h1>浜田高校<br>オープンスクール開催！</h1>
+      <p class="text-xl mt-2">未来の自分に、出会おう。</p>
+    </div>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="container mx-auto px-4 py-8">
+    
+    <!-- 写真を配置するためのスペース -->
+    <section class="section bg-white p-6 rounded-xl shadow-lg mb-8">
+        <div class="flex justify-center">
+            <div class="bg-gray-200 rounded-xl shadow-md flex items-center justify-center p-16 text-gray-500 w-full md:w-2/5 aspect-video">
+                写真1
+            </div>
+        </div>
+    </section>
+
+    <!-- イントロダクション -->
+    <section class="section bg-white p-6 rounded-xl shadow-lg mb-8">
+      <h2 class="text-2xl font-bold text-gray-800 border-b-2 border-orange-200 pb-2 mb-4">ようこそ、浜田高校へ！</h2>
+      <p class="text-gray-700">
+        浜田高校のオープンスクールは、ただ話を聞くだけではありません。実際の学校の雰囲気を感じ、在校生と直接話すことで、未来の高校生活を具体的にイメージできる特別な一日です。ぜひ、保護者の方と一緒にご参加ください。
+      </p>
+    </section>
+
+    <!-- 開催情報 -->
+    <section class="section bg-white p-6 rounded-xl shadow-lg mb-8">
+      <h2 class="text-2xl font-bold text-gray-800 border-b-2 border-orange-200 pb-2 mb-4">開催日時・場所・持ち物</h2>
+      <!-- Flexboxを使って画像とテキストを横並びに配置 -->
+      <div class="flex flex-col md:flex-row items-center md:space-x-8">
+        <div class="space-y-4 w-full md:w-1/2">
+          <!-- 日時を8月1日 9:00〜12:00に更新 -->
+          <p class="text-lg font-semibold">日時：<span class="font-normal">8月1日（木）9:00〜12:00</span></p>
+          <p class="text-lg font-semibold">受付場所：<span class="text-orange-500">体育館下</span></p>
+          <p class="text-lg font-semibold">対象：中学生とその保護者</p>
+          <p class="text-lg font-semibold">持ち物：<span class="font-normal">筆記用具、上履き、体育館シューズ</span></p>
+          <p class="text-gray-600">※保護者の方の同伴も可能です。ご一緒にご来校ください。</p>
+        </div>
+        <!-- 写真を配置するためのスペース -->
+        <div class="mt-8 md:mt-0 w-full md:w-1/2">
+          <div class="bg-gray-200 rounded-xl shadow-md flex items-center justify-center p-16 text-gray-500">
+            ここに写真が入ります
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- プログラム -->
+    <section class="section bg-white p-6 rounded-xl shadow-lg mb-8">
+      <h2 class="text-2xl font-bold text-gray-800 border-b-2 border-orange-200 pb-2 mb-4">オープンスクールのプログラム</h2>
+      <ul class="list-none space-y-4">
+        <li class="flex items-start">
+          <div class="flex-shrink-0 w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center text-white font-bold mr-4">1</div>
+          <p class="text-gray-700"><strong>校長挨拶：</strong>浜田高校の教育理念や目指す姿について、校長先生から直接お話します。</p>
+        </li>
+        <li class="flex items-start">
+          <div class="flex-shrink-0 w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center text-white font-bold mr-4">2</div>
+          <p class="text-gray-700"><strong>生徒紹介ムービー：</strong>部活動や学校行事など、生徒たちのリアルな姿を映像でご覧いただけます。</p>
+        </li>
+        <li class="flex items-start">
+          <div class="flex-shrink-0 w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center text-white font-bold mr-4">3</div>
+          <p class="text-gray-700"><strong>先輩との質問コーナー：</strong>グループに分かれて、在校生の先輩たちと自由に話せる時間です。勉強や部活、学校の雰囲気など、気になることを何でも聞いてみましょう！</p>
+        </li>
+        <li class="flex items-start">
+          <div class="flex-shrink-0 w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center text-white font-bold mr-4">4</div>
+          <p class="text-gray-700"><strong>学校案内：</strong>生徒が主体となって校内をご案内します。教室や体育館、図書館など、普段の学校生活をのぞいてみましょう。</p>
+        </li>
+        <li class="flex items-start">
+          <div class="flex-shrink-0 w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center text-white font-bold mr-4">5</div>
+          <p class="text-gray-700"><strong>生徒会長挨拶：</strong>生徒会長が、浜田高校の魅力や生徒会活動について熱く語ります。</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 参加申し込みボタン -->
+    <section class="text-center py-8">
+      <a href="#" class="inline-block bg-orange-500 text-white font-bold py-4 px-8 rounded-full shadow-lg hover:bg-orange-600 transition-colors">
+        参加申し込みフォームへ
+      </a>
+      <p class="text-sm mt-2 text-gray-500">※お申し込みの締め切りは<span class="font-bold">7月15日</span>です。</p>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="bg-gray-800 text-white py-6 mt-8">
+    <div class="container mx-auto text-center text-sm">
+      <p>&copy; 浜田高校 All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
